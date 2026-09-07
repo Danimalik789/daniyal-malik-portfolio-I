@@ -29,20 +29,20 @@ export interface Skill {
 
 export const DATA = {
   name: "DANIYAL MALIK",
-  role: "Full Stack Web Developer (MERN)",
+  role: "Full Stack Developer (MERN)",
   email: "danyalmalik789@gmail.com",
   phone: "+92 300 5572189",
   linkedin: "linkedin.com/in/daniyalmalik789",
   github: "github.com/danimalik789",
-  location: "Lahore, PK",
+  location: "Rawalpindi, Pakistan",
   summary: "Full Stack Developer specializing in the MERN stack with 1 year + hands-on experience building scalable web applications. Proficient in front-end and back-end development, focusing on responsive design, efficient APIs, and maintainable code.",
   resume: cvPdf,
 
   experiences: [
     {
       company: "Techinn 360°",
-      role: "Full Stack Web Developer (MERN)",
-      period: "May 2025 - Present",
+      role: "Full Stack Developer (MERN)",
+      period: "May 2025 - September 2026",
       location: "Islamabad",
       description: [
         "Develop and maintain a full-stack Car Auction Portal, enabling user registration, vehicle browsing, real-time bidding, and auction management.",
@@ -120,6 +120,7 @@ export const DATA = {
     { name: "Git & GitHub", category: "Technical" },
     { name: "Postman", category: "Technical" },
     { name: "JWT", category: "Technical" },
+    { name: 'Claude.Ai, Copilot & Antigravity', category: "Tool" },
     { name: "MySQL", category: "Technical" },
     { name: "Tailwind CSS", category: "Technical" },
     { name: "Problem-solving", category: "Soft" },
